@@ -1,0 +1,51 @@
+company_name,domain,vendor,service_category,processed_in,auth_label,hosting_platform,primary_cloud,dora_label,status,source
+monday.com Legal Portal,monday.com,TypeSafe AI,AI and LLM,Global,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://monday.com/l/privacy/sub-processors-subsidiaries-support/
+BCG Global,bcg.com,Google,AI and LLM,Global,Enterprise Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://www.bcg.com/about/third-party-sub-processors
+Flipsnack,flipsnack.com,Anthropic,AI and LLM,United States,Enterprise Companies,Flipsnackserver,Amazon Web Services,Global Trust Disclosed,listed,https://legal.flipsnack.com/flipsnack-sub-processors
+Articulate,articulate.com,OpenAI,AI and LLM,United States,Enterprise Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.articulate.com/trust/gdpr/subprocessors/
+ElevenLabs,elevenlabs.io,Anthropic,AI and LLM,United States,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://compliance.elevenlabs.io/subprocessors
+Algolia,algolia.com,Anthropic,AI and LLM,United States,Enterprise Companies,Google Cloud,Amazon Web Services,Global Trust Disclosed,listed,https://www.algolia.com/policies/infrastructure-and-sub-processors
+Descript,descript.com,OpenRouter,AI and LLM,United States,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.descript.com/subprocessors
+Replit,replit.com,Fireworks AI,AI and LLM,United States,Enterprise Companies,Cloudflare,Microsoft Azure,Global Trust Disclosed,listed,https://replit.com/subprocessors
+Snyk,snyk.io,OpenAI,AI and LLM,United States,Enterprise Companies,Vercel,Google Cloud,Global Trust Disclosed,listed,https://snyk.io/policies/subprocessors/
+Deepgram,deepgram.com,Baseten,AI and LLM,Global,Enterprise Companies,Netlify,Amazon Web Services,Global Trust Disclosed,listed,https://deepgram.com/privacy/subprocessors
+Writesonic,writesonic.com,Anthropic,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://writesonic.com/legal/dpa
+Jasper,jasper.ai,Cohere,AI and LLM,United States,Enterprise Companies,Vercel,Google Cloud,Global Trust Disclosed,listed,https://www.jasper.ai/legal/sub-processors
+krisp.ai,krisp.ai,Anthropic,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.krisp.ai/subprocessors
+Silktide,silktide.com,SpaceXAI LLC,AI and LLM,United States,Enterprise Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://silktide.com/legal/sub-processors/
+Whova,whova.com,OpenAI,AI and LLM,Global,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://whova.com/resources/whova-subprocessors/
+Wrike,wrike.com,Microsoft,AI and LLM,"US, EU, AU (depending on customer’s selected region)",Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.wrike.com/legal/subprocessors-list/
+Syncfusion,syncfusion.com,OpenAI,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.syncfusion.com/legal/sub-processors/
+SurveySparrow,surveysparrow.com,OpenAI,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://surveysparrow.com/legal/sub-processor-policy/
+Raycast,raycast.com,Baseten,AI and LLM,United States,Enterprise Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://trust.raycast.com/subprocessors
+Easy Peasy.AI,easy-peasy.ai,Anthropic,AI and LLM,United States,Enterprise Companies,Cloudflare,Cloudflare,Global Trust Disclosed,listed,https://easy-peasy.ai/es/sub-processors
+SurveyMonkey,surveymonkey.com,Anthropic,AI and LLM,United States,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://de.surveymonkey.com/mp/legal/subprocessor-list/
+HackerOne,hackerone.com,OpenAI,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.hackerone.com/terms/subprocessors
+Zapier,zapier.com,Baseten,AI and LLM,United States,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://zapier.com/legal/subprocessors
+AppsFlyer,appsflyer.com,OpenAI,AI and LLM,United States,Enterprise Companies,Af Wh Impressions S2S Api,Anthropic,Global Trust Disclosed,listed,https://www.appsflyer.com/legal/subprocessors/
+ClickUp,clickup.com,Anthropic,AI and LLM,United States,Enterprise Companies,Amazon CloudFront,Amazon Web Services,Global Trust Disclosed,listed,https://clickup.com/terms/dpa/subprocessors
+Check Point Software,checkpoint.com,Anthropic,AI and LLM,United States,Enterprise Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.checkpoint.com/sub-processors-list/
+Intercom,intercom.com,OpenAI,AI and LLM,United States,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.intercom.com/legal/subprocessors-list
+MongoDB,mongodb.com,Baseten,AI and LLM,United States,Enterprise Companies,Envoy,Amazon Web Services,Global Trust Disclosed,listed,https://www.mongodb.com/products/platform/trust/subprocessors
+Cursor,cursor.com,Baseten,AI and LLM,Canada,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://trust.cursor.com/subprocessors
+Pega,pega.com,Microsoft,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.pega.com/subprocessors
+Replit,replit.com,OpenAI,AI and LLM,United States,Enterprise Companies,Cloudflare,Microsoft Azure,Global Trust Disclosed,listed,https://replit.com/subprocessors
+8x8,8x8.com,SpaceXAI LLC,AI and LLM,United States,Enterprise Companies,Netlify,Amazon Web Services,Global Trust Disclosed,listed,https://trust.8x8.com/subprocessors
+Expensify,expensify.com,OpenAI,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.expensify.com/subprocessors
+N8N,n8n.io,OpenAI,AI and LLM,United States,Enterprise Companies,Cloudflare,Microsoft Azure,Global Trust Disclosed,listed,https://n8n.io/legal/sub-processors/
+Writesonic,writesonic.com,Pinecone,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://writesonic.com/legal/dpa
+You.com,you.com,Anthropic,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.you.com/subprocessors
+You.com,you.com,Together AI,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.you.com/subprocessors
+Glideapps,glideapps.com,Anthropic,AI and LLM,Global,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.glideapps.com/legal/subprocessors
+Jobber,getjobber.com,OpenAI,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.getjobber.com/subprocessors/
+Podium,podium.com,Anthropic,AI and LLM,Global,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.podium.com/subprocessors
+SundaySky,sundaysky.com,OpenAI,AI and LLM,Global,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://trust.sundaysky.com/subprocessors
+Givebutter,givebutter.com,Anthropic,AI and LLM,Global,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.givebutter.com/subprocessors
+Wrike,wrike.com,OpenAI,AI and LLM,"US, EU (depending on customer’s selected region)",Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.wrike.com/legal/subprocessors-list/
+Silverchair,silverchair.com,OpenAI,AI and LLM,United States,Enterprise Companies,Microsoft IIS,Amazon Web Services,Global Trust Disclosed,listed,https://www.silverchair.com/legal/subprocessors/
+Whimsical,whimsical.com,OpenAI,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://whimsical.com/terms/privacy/sub-processors
+WildApricot,wildapricot.com,Anthropic,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.wildapricot.com/subprocessors
+Pipefy,pipefy.com,LangChain,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.pipefy.com/sub-processors
+Egnyte,egnyte.com,Anthropic,AI and LLM,United States,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.egnyte.com/subcontractors
+LlamaIndex,llamaindex.ai,Modal,AI and LLM,"US, EU",Enterprise Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://security.llamaindex.ai/subprocessors
+Attio,attio.com,OpenAI,AI and LLM,"OpenAI, LLC, 1455 3rd Street, San Francisco, CA 94158",Enterprise Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://trust.attio.com/subprocessors
